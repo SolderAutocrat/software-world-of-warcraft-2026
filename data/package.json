@@ -1,0 +1,16 @@
+{
+  "build": "qrvv-53b7fd",
+  "stack": [
+    "javascript",
+    "rust",
+    "ruby",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 858,
+  "rev": "jcbg-a2aa"
+}
