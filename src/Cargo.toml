@@ -1,0 +1,7 @@
+[package]
+name = "software_world_of_warcraft_2026"
+version = "0.3.10"
+edition = "2021"
+
+[dependencies]
+# mhfg-9577
