@@ -1,0 +1,10 @@
+{
+  "name": "software-world-of-warcraft-2026",
+  "version": "0.6.5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node present.js"
+  },
+  "rev": "ra57-474b"
+}
