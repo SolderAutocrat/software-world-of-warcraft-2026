@@ -1,0 +1,8 @@
+# qrvv-53b7fd
+Thumbs.db
+*.gem
+*.user
+*.log
+node_modules/
+target/
+# f984-461a
